@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "author": "IoT Environmental System",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 0,
+      "left": 0
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": -150,
+      "left": -100
+    },
+    {
+      "type": "wokwi-pir-motion-sensor",
+      "id": "pir",
+      "top": -150,
+      "left": 100
+    }
+  ],
+  "connections": [
+    ["esp:15", "dht:SDA", "green"],
+    ["esp:3V3", "dht:VCC", "red"],
+    ["esp:GND", "dht:GND", "black"],
+
+    ["esp:2", "pir:OUT", "blue"],
+    ["esp:3V3", "pir:VCC", "red"],
+    ["esp:GND", "pir:GND", "black"]
+  ]
+}
